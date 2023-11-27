@@ -39,7 +39,7 @@ Property | Type | Description | Required |
 **height** | `Integer<int32>` | Animation height in pixels.<br /><br />`>= 1`<br />Example: `480` | **!**
 **duration** | `Integer<int32>` | Duration of the animation in seconds.<br /><br />`>= 1`<br />Example: `8` | **!**
 **fileName** | `String` | Original animation filename as defined by sender.<br /><br />`<= 256 characters`<br />Example: `animation.mp4` |
-**mimeType** | `String` |  MIME type of the file.<br /><br />`<= 256 characters`<br />Example: `video/mp4.` |
+**mimeType** | `String` | MIME type of the file.<br /><br />`<= 256 characters`<br />Example: `video/mp4.` |
 **fileSize** | `Integer<int64>` | File size in bytes.<br /><br />`>= 1`<br />Example: `420621`<br /> |
 **thumbFileId** | `String` | Identifier for thumbnail file of the animation, which can be used to download or reuse the thumbnail file from Telegram's servers.<br /><br />`<= 256 characters`<br />Example: `QQGXHYE8HWeRWXTBAQp_NAAGI62pj20nm6KJI-g67dC89ZYxw98TS76PO5M4kjI3GfE21bA` | **!**
 **thumbFileUniqueId** | `String` | Unique identifier for thumbnail file of the animation, which is supposed to be the same over time and for different bots. Can't be used to download or reuse the thumbnail file from Telegram's servers.<br /><br />`<= 256 characters`<br />Example: `4mLKji3GF1DCbA` | **!**
