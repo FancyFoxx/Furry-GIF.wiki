@@ -49,5 +49,5 @@ Property | Type | Description | Required |
 **rating** | `String<enum>` | Content rating for the animation.<br /><br />Allowed values:<ul><li>`safe`</li><li>`explicit`</li></ul> |
 **uploadedBy** | [[User]] | User who uploaded the animation. | **!**
 **approvedBy** | [[User]] | User who approved the animation. |
-**createdAt** | `String<date-time>` | Date and time the animation was added to the library of Gifs. | **!**
-**updatedAt** | `String<date-time>` | Date and time the animation last had its properties updated. |
+**createdAt** | `String<date-time>` | Date and time the animation was added to the library of Gifs.<br /><br />Example: `2024-01-01 13:45:56 ` | **!**
+**updatedAt** | `String<date-time>` | Date and time the animation last had its properties updated.<br /><br />Example: `2024-01-15 09:18:27 ` |
